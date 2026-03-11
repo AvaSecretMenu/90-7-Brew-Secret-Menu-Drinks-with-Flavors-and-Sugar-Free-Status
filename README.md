@@ -9,7 +9,8 @@ This guide lists **90+ secret menu drinks at 7 Brew**, including:
 - Coffee, Energy, Fizz, Matcha, and Chai drinks  
 - Ordering tips  
 
-If you love experimenting with drinks, this guide will help you discover some of the **most creative flavor combinations available at 7 Brew**.
+For a deeper breakdown of recipes, flavor profiles, and ordering guides, you can also explore the complete resource, including flavor types, recipe variation, ordering tips, low-calorie and sugar-free tricks, all at this link:  
+https://7brewsecretdrinks.com/
 
 # 7 Brew Secret Energy & Fizz Drinks
 
